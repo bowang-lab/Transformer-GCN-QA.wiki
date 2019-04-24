@@ -2,7 +2,7 @@
 
 This project follows the [Google Style Guide for Python](https://google.github.io/styleguide/pyguide.html) with few exceptions. 
 
-- We use the [flake8](https://pypi.org/project/flake8/) linter. On VSCode, this can be selected / installed by opening the command palate and choosing: `Python: Select Linter` > `flake8`.
+- We use the [flake8](https://pypi.org/project/flake8/) linter. On VSCode, this can be selected/installed by opening the command palate and choosing: `Python: Select Linter` > `flake8`.
 - We set a maximum line length of 100. The `tox.ini` file in this packages repository specifies this, overwriting `flake8`'s default line length (79).
 
 ### Refactoring
@@ -13,7 +13,7 @@ Import statements are automatically sorted using [`isort`](https://pypi.org/proj
 
 ## Unit Testing, Code Review, and Continous Integration
 
-We use [`pytest`](https://docs.pytest.org/en/latest/contents.html) as our unit testing framework and [`tox`](https://tox.readthedocs.io/en/latest/) to manage testing and for checking our package against best practices. Additionally, we use TravisCI for continous integration, and Codacy for automated code reviews.
+We use [`pytest`](https://docs.pytest.org/en/latest/contents.html) as our unit testing framework and [`tox`](https://tox.readthedocs.io/en/latest/) to manage testing and for checking our package against best practices. Additionally, we use TravisCI for continuous integration and Codacy for automated code reviews.
 
 To run a complete check on the package (which includes unit tests, and checking the package structure and manifest file), simply call `tox` from the root of the package directory
 
@@ -29,4 +29,4 @@ Unit tests are organized under `src/tests`. We use the unit test framework `pyte
 
 #### conftest.py
 
-In `src/tests/conftest.py`, you should place any `pytest` fixtures that are used in the unit tests. These fixtures will be avaliable to the classes and methods under `src/tests/test_*.py`. You can read more about `pytest` fixtures [here](https://docs.pytest.org/en/latest/fixture.html).
+In `src/tests/conftest.py`, you should place any `pytest` fixtures that are used in the unit tests. These fixtures will be available to the classes and methods under `src/tests/test_*.py`. You can read more about `pytest` fixtures [here](https://docs.pytest.org/en/latest/fixture.html).
