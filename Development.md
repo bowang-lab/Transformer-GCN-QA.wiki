@@ -5,6 +5,12 @@ This project follows the [Google Style Guide for Python](https://google.github.i
 - We use the [flake8](https://pypi.org/project/flake8/) linter. On VSCode, this can be selected / installed by opening the command palate and choosing: `Python: Select Linter` > `flake8`.
 - We set a maximum line length of 100. The `tox.ini` file in this packages repository specifies this, overwriting `flake8`'s default line length (79).
 
+### Refactoring
+
+#### Import statements
+
+Import statements are automatically sorted using [`isort`](https://pypi.org/project/isort/). If you are using VSCode, `isort` is included under the [python extension](https://marketplace.visualstudio.com/itemdetails?itemName=ms-python.python). Simply open the command palette and select: `Python Refactor: Sort Imports`.
+
 ## Unit Testing, Code Review, and Continous Integration
 
 We use [`pytest`](https://docs.pytest.org/en/latest/contents.html) as our unit testing framework and [`tox`](https://tox.readthedocs.io/en/latest/) to manage testing and for checking our package against best practices. Additionally, we use TravisCI for continous integration, and Codacy for automated code reviews.
