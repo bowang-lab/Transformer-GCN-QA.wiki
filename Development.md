@@ -11,6 +11,10 @@ This project follows the [Google Style Guide for Python](https://google.github.i
 
 Import statements are automatically sorted using [`isort`](https://pypi.org/project/isort/). If you are using VSCode, `isort` is included under the [python extension](https://marketplace.visualstudio.com/itemdetails?itemName=ms-python.python). Simply open the command palette and select: `Python Refactor: Sort Imports`.
 
+### Commit Messages
+
+Besides the usual best practices for `git` commit messages, feel free to add an emjoi to the beginning of the commit message according to [these guidelines](https://gitmoji.carloscuesta.me/).
+
 ## Unit Testing, Code Review, and Continous Integration
 
 We use [`pytest`](https://docs.pytest.org/en/latest/contents.html) as our unit testing framework and [`tox`](https://tox.readthedocs.io/en/latest/) to manage testing and for checking our package against best practices. Additionally, we use TravisCI for continuous integration and Codacy for automated code reviews.
