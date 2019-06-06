@@ -47,12 +47,11 @@ Because the compute nodes are air-gapped, you will need to download a BERT model
 
 - If you want to use the default BERT model (recommended), simply call a training session and cancel it as soon as training begins
 
-
 ```
-(transformer-gcn-qa) $ python -m src.cli.train -i ./path/to/preprocessed_wiki_or_medhop
+(transformer-gcn-qa) $ python -m src.cli.train -i path/to/preprocessed/wiki/or/medhop
 ```
 
-- If you want to use one of the BERT models from (see [here](https://github.com/huggingface/pytorch-pretrained-BERT/blob/2a329c61868b20faee115a78bdcaf660ff74cf41/pytorch_pretrained_bert/modeling.py#L536) for list of pre-trained BERT models), first set `src.constants.PRETRAINED_BERT_MODEL` to your model name and run a training session, cancelling it as soon as training beings (as above).
+- If you want to use one of the BERT models from [pytorch-pretrained-bert](https://github.com/huggingface/pytorch-pretrained-BERT) (see [here](https://github.com/huggingface/pytorch-pretrained-BERT/blob/2a329c61868b20faee115a78bdcaf660ff74cf41/pytorch_pretrained_bert/modeling.py#L536) for list of pre-trained BERT models), first set `src.constants.PRETRAINED_BERT_MODEL` to your model name and run a training session, cancelling it as soon as training beings (as above).
 
 - If you want to supply your own model, simply set `src.constants.PRETRAINED_BERT_MODEL` to your model's path on disk. There is no need to run a training session.
 
