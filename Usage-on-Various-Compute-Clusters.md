@@ -31,6 +31,8 @@ $ ENVDIR=~/transformer-gcn-qa
 $ virtualenv --no-download $ENVDIR
 $ source $ENVDIR/bin/activate
 (transformer-gcn-qa) $ pip install --upgrade pip
+# Install Torch seperately to make sure we get the latest version avail on CC
+(transformer-gcn-qa) $ pip install torch==1.1.0 --no-index
 (transformer-gcn-qa) $ pip install --no-index -r requirements.txt
 (transformer-gcn-qa) $ python -m spacy download en_core_web_lg
 (transformer-gcn-qa) $ pip install --verbose --no-cache-dir torch-scatter --no-index
