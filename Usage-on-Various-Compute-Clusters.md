@@ -39,7 +39,7 @@ $ source $ENVDIR/bin/activate
 (transformer-gcn-qa) $ pip install --verbose --no-cache-dir torch-sparse --no-index
 (transformer-gcn-qa) $ pip install --verbose --no-cache-dir torch-cluster --no-index
 (transformer-gcn-qa) $ pip install torch-geometric --no-index
-# Optional, keep track of all requriments in this env so it can be recreated
+# Optional, keep track of all requirements in this env so it can be recreated
 (transformer-gcn-qa) $ pip freeze > compute_node_requirements.txt
 ```
 
