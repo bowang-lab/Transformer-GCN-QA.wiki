@@ -54,7 +54,7 @@ Because the compute nodes are air-gapped, you will need to download a BERT model
 (transformer-gcn-qa) $ python -m src.cli.train -i path/to/preprocessed/wiki/or/medhop
 ```
 
-- If you want to use one of the BERT models from [pytorch-transformers](https://huggingface.co/pytorch-transformers/index.html) (see [here](https://huggingface.co/pytorch-transformers/pretrained_models.html) for list of pre-trained BERT models), first set `saber.constants.PRETRAINED_BERT_MODEL` to your model name and run a training session, cancelling it as soon as training begins (as above).
+- If you want to use one of the BERT models from [pytorch-transformers](https://huggingface.co/pytorch-transformers/index.html) (see [here](https://huggingface.co/pytorch-transformers/pretrained_models.html) for list of pre-trained BERT models), first set `src.constants.PRETRAINED_BERT_MODEL` to your model name and run a training session, cancelling it as soon as training begins (as above).
 
 - If you want to supply your own model, simply set `src.constants.PRETRAINED_BERT_MODEL` to your model's path on disk. There is no need to run a training session.
 
