@@ -50,11 +50,15 @@ python -m spacy download en-core-web-lg
 (transformer-gcn-qa) $ pip freeze > cc_requirements.txt
 ```
 
-Downloading the datasets
+### Downloading the datasets
 
 Make a directory to store your datasets, e.g.
 
-(transformer-gcn-qa) $ mkdir $PROJECT_DIR/Transformer-GCN-QA/preprocessed_datasets
+```sh
+(transformer-gcn-qa) $ mkdir $PROJECT_DIR/Transformer-GCN-QA/datasets
+```
+
+Download the qangaroo datasets from [here](https://drive.google.com/file/d/1ytVZ4AhubFDOEL7o7XrIRIyhU8g9wvKA/view) and unzip them in this directory.
 
 ### Download a BERT model
 
@@ -94,9 +98,12 @@ To train the model, you will need to create a `train.sh` script. For example:
 
 # Load required models and activate the enviornment
 ENVDIR=~/transformer-gcn-qa/
+WORKDIR=/home/johnmg/projects/def-someuser/johnmg/Transformer-GCN-QA
 
 module load python/3.7 cuda/10.0
 source $ENVDIR/bin/activate
+
+cd $WORKDIR
 
 # Train the model
 python -m src.cli.train -i path/to/preprocessed/wiki/or/medhop --rgcn_size 512 --evaluation_steps 2
