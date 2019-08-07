@@ -30,8 +30,8 @@ $ ENVDIR=~/transformer-gcn-qa
 
 # Create a virtual environment
 $ module load python/3.7 cuda/10.0
-$ virtualenv --no-download --python=python3.7 $ENV
-$ source $ENV/bin/activate
+$ virtualenv --no-download --python=python3.7 $ENVDIR
+$ source $ENVDIR/bin/activate
 (transformer-gcn-qa) $ pip install --upgrade pip
 
 
@@ -85,7 +85,7 @@ To train the model, you will need to create a `train.sh` script. For example:
 ENVDIR=~/transformer-gcn-qa/
 
 module load python/3.7 cuda/10.0
-source $ENVDIR/env/bin/activate
+source $ENVDIR
 
 # Train the model
 python -m src.cli.train -i path/to/preprocessed/wiki/or/medhop --rgcn_size 512 --evaluation_steps 2
