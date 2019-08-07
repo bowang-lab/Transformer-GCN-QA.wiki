@@ -17,6 +17,7 @@ Then clone the repo to your `PROJECT` folder
 ```sh
 # "def-someuser" will be the group you belong to
 $ PROJECT_DIR=~/projects/<def-someuser>/<username>
+$ cd $PROJECT_DIR
 $ git clone https://github.com/bowang-lab/Transformer-GCN-QA.git
 $ cd Transformer-GCN-QA
 ```
