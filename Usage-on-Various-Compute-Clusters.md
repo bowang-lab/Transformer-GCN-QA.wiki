@@ -89,7 +89,7 @@ To train the model, you will need to create a `train.sh` script. For example:
 # Wall time and job details
 #SBATCH --time=1:00:00
 #SBATCH --job-name=example
-#SBATCH --output=$SCRATCH/output/%j.txt
+#SBATCH --output=./output/%j.txt
 # Emails me when job starts, ends or fails
 #SBATCH --mail-user=example@gmail.com
 #SBATCH --mail-type=ALL
