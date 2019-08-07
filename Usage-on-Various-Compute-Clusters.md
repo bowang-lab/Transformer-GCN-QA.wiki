@@ -34,16 +34,27 @@ $ virtualenv --no-download --python=python3.7 $ENVDIR
 $ source $ENVDIR/bin/activate
 (transformer-gcn-qa) $ pip install --upgrade pip
 
-
 # Packages available in the CC wheelhouse
 (transformer-gcn-qa) $ pip install spacy neuralcoref torch pytorch-pretrained-bert tensorboard torch-scatter torch-sparse torch-cluster torch-geometric  --no-index
+
+# Install the nightly build of PyTorch (TEMPORARY)
+(transformer-gcn-qa) $ pip install torch_nightly -f https://download.pytorch.org/whl/nightly/cu100/torch_nightly.html
 
 # Install Transformer-GCN-QA
 (transformer-gcn-qa) $ pip install -e .
 
+# Download and Install a SpaCy model
+python -m spacy download en-core-web-lg
+
 # Keep track of all requirements in this env so it can be recreated (OPTIONAL)
 (transformer-gcn-qa) $ pip freeze > cc_requirements.txt
 ```
+
+Downloading the datasets
+
+Make a directory to store your datasets, e.g.
+
+(transformer-gcn-qa) $ mkdir $PROJECT_DIR/Transformer-GCN-QA/preprocessed_datasets
 
 ### Download a BERT model
 
