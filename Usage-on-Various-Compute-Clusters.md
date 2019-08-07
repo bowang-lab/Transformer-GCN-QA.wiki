@@ -85,7 +85,7 @@ To train the model, you will need to create a `train.sh` script. For example:
 ENVDIR=~/transformer-gcn-qa/
 
 module load python/3.7 cuda/10.0
-source $ENVDIR
+source $ENVDIR/bin/activate
 
 # Train the model
 python -m src.cli.train -i path/to/preprocessed/wiki/or/medhop --rgcn_size 512 --evaluation_steps 2
