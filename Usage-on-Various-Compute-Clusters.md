@@ -35,16 +35,18 @@ $ source $ENVDIR/bin/activate
 (transformer-gcn-qa) $ pip install --upgrade pip
 
 # Packages available in the CC wheelhouse
-(transformer-gcn-qa) $ pip install spacy neuralcoref torch pytorch-pretrained-bert tensorboard torch-scatter torch-sparse torch-cluster torch-geometric  --no-index
+(transformer-gcn-qa) $ pip install spacy neuralcoref torch pytorch-pretrained-bert torch-scatter torch-sparse torch-cluster torch-geometric --no-index
 
-# Install the nightly build of PyTorch (TEMPORARY)
-(transformer-gcn-qa) $ pip install torch_nightly -f https://download.pytorch.org/whl/nightly/cu100/torch_nightly.html
+# Install TensorBoard (TEMPORARY)
+(transformer-gcn-qa) $ pip install tb-nightly
+(transformer-gcn-qa) $ pip install future --no-index
+(transformer-gcn-qa) $ pip install Pillow --no-index
 
 # Install Transformer-GCN-QA
 (transformer-gcn-qa) $ pip install -e .
 
 # Download and Install a SpaCy model
-python -m spacy download en-core-web-lg
+(transformer-gcn-qa) $ python -m spacy download en_core_web_lg
 
 # Keep track of all requirements in this env so it can be recreated (OPTIONAL)
 (transformer-gcn-qa) $ pip freeze > cc_requirements.txt
@@ -106,7 +108,7 @@ source $ENVDIR/bin/activate
 cd $WORKDIR
 
 # Train the model
-python -m src.cli.train -i path/to/preprocessed/wiki/or/medhop --rgcn_size 512 --evaluation_steps 2
+python -m src.cli.train -i path/to/preprocessed/wiki/or/medhop
 ```
 Submit this job to the queue with `sbatch train.sh`. To run the same job interactively, use
 
